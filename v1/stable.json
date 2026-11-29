@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "published": "2026-11-28T22:10:19Z",
+  "published": "2026-11-29T00:31:18Z",
   "latest": {
-    "version": "0.9.17-r02",
+    "version": "0.9.17-r03",
     "min_from_version": "0.8.0",
-    "url": "https://github.com/stevejboyle/sjb-os/releases/download/v0.9.17-r02/sjb-os-0.9.17-r02.upgrade",
-    "size": 174511616,
-    "sha256": "19e61a1ea16c41bb586b08ffa829b3e5a499c67b5210797e90a42f4791fde6fc",
-    "notes": "https://github.com/stevejboyle/sjb-os/releases/tag/v0.9.17-r02"
+    "url": "https://github.com/stevejboyle/sjb-os/releases/download/v0.9.17-r03/sjb-os-0.9.17-r03.upgrade",
+    "size": 174540288,
+    "sha256": "11ca712cb5cbfd5b36540dfea8fe7089dba9234118aaadba891f9b10d84dc097",
+    "notes": "https://github.com/stevejboyle/sjb-os/releases/tag/v0.9.17-r03"
   }
 }
